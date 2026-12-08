@@ -12,7 +12,7 @@
     "@iconify-json/lucide": "^1.2.147",
     "@iconify/tailwind4": "^1.2.3",
     "@tailwindcss/cli": "^4.3.5",
-    "basecoat-css": "^1.1.0",
+    "basecoat-css": "^1.3.0",
     "geist": "^1.8.2",
     "tailwindcss": "^4.3.3"
   }
